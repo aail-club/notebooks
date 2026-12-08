@@ -10,6 +10,7 @@ Colab notebooks for Applied AI Lab sessions.
 | 3 | First contact with data: loading and exploring a dataset with pandas | [Open](https://colab.research.google.com/github/aail-club/notebooks/blob/main/03-pandas-intro/pandas-intro.ipynb) |
 | 5 | Your first predictor: fitting a model, reading what it learned, and train/test splits | [Open](https://colab.research.google.com/github/aail-club/notebooks/blob/main/05-first-predictor/first-predictor.ipynb) |
 | 6 | When models lie: the lazy model, confusion matrices, recall, and KNN | [Open](https://colab.research.google.com/github/aail-club/notebooks/blob/main/06-when-models-lie/when-models-lie.ipynb) |
+| 6, Part 2 | When models lie: linear vs logistic regression | [Open](https://colab.research.google.com/github/aail-club/notebooks/blob/main/06-when-models-lie/when-models-lie-part-2.ipynb) |
 
 ## How to use
 
